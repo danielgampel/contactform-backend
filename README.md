@@ -2,6 +2,14 @@
 
 In August 2025 I was a sales engineering intern at Commvault. I built this simple three-tier web app on Microsoft Azure so we could show a client how Commvault Cloud Rewind brings a cloud app back after an attack.
 
+| | |
+|---|---|
+| **My role** | Built and deployed the app, then ran the recovery with a coworker |
+| **Coworker's role** | Attacked the app with malware, then ran the recovery with me |
+| **Result** | The app went from down to fully working in about five minutes |
+| **Audience** | A prospective client interested in Cloud Rewind |
+| **Stack** | Azure Static Web Apps, Azure App Service, Azure SQL, Node.js, Express, GitHub Actions |
+
 ## The app
 
 ```mermaid
