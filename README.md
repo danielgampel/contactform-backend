@@ -26,4 +26,4 @@ Both parts deploy automatically from GitHub with GitHub Actions. The database co
 
 We ran this demo for a client who was interested in the service.
 
-The Azure resources ran under Commvault's account and have since been taken down, so the app is no longer live.
+The app ran in Commvault's Azure account, so this repo is the code, not a live site.
