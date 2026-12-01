@@ -65,7 +65,7 @@ function getDbConnection() {
         }
     });
 
-    console.log(`Parsed config: Server=${config.server}, Port=${config.options.port}, DB=${config.options.database}, User=${config.authentication.options.userName}`);
+    console.log(`Parsed config: Server=${config.server}, DB=${config.options.database}`);
     return new Connection(config);
 }
 
@@ -73,7 +73,6 @@ function getDbConnection() {
 app.post('/api/contacts', (req, res) => {
     console.log("Received POST request on /api/contacts");
     const { name, email, phone } = req.body;
-    console.log("Request body:", req.body);
 
     if (!name || !email || !phone) {
         console.error("Validation failed: Missing fields.");
